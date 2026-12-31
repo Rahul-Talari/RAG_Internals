@@ -1,4 +1,36 @@
-﻿# RAG Top View
+﻿![RAG architecture flow](images/rag_architecture.png)
+
+*Editable source: [rag_architecture.drawio](images/rag_architecture.drawio)*
+
+<pre>
+=====================================================================================================================================================================================
+                                                                    RAG Architecture
+=====================================================================================================================================================================================
+<b>Indexing (Offline)</b>: Document Ingestion → OCR / Parsing → Cleaning & Normalization → Metadata Extraction
+                    Chunking + Metadata Association → Embedding Generation → Knowledge Base Construction (Vector DB/Knowledge Graph)
+
+<b>Session Management</b>  : Session Creation / Retrieval → Fetch Conversation History from DB
+<b>Retrieval (Online)</b>  : User Query → Query Processing → Query Embedding → Search (Semantic/Keyword/Hybrid) → Top-K Results → Reranking → Relevant Context Selection
+<b>Augmentation</b>        : System Prompt + Retrieved Context + Conversation Memory + User Question → Context-Aware Prompt Construction
+<b>Generation</b>          : Context-Aware Prompt → LLM → Optional Tool Calling (Tool Selection → Execution → Tool Result) → Guardrails & Output Validation → Final Answer + Citations
+<b>Session Persistance</b> : Save User Query + Assistant Response + Citations + Session Metadata → Update Conversation History in DB
+
+<b>RAG Evaluation</b>:  
+    - <b>Indexing</b>      : Chunk Quality, Chunk Size/Overlap, Embedding Benchmarking
+    - <b>Retrieval</b>     : Recall@K, Precision@K, Hit Rate, MRR
+    - <b>Reranking</b>     : NDCG, MRR, Relevance Improvement
+    - <b>Generation</b>    : Faithfulness, Answer Relevancy, Correctness, Groundedness
+    - <b>System</b>        : Latency, Cost, Security, Tool Execution Accuracy
+
+<b>Engineering</b>:
+    - Prompt Engineering
+    - LLM Engineering, Inference Engineering
+    - Context Engineering
+    - RAG Engineering
+=====================================================================================================================================================================================
+</pre>
+
+# RAG Top View
 
 ## 1) Core engineering layers
 
