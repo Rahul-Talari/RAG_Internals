@@ -1,8 +1,4 @@
-﻿![RAG architecture flow](images/rag_architecture.png)
-
-*Editable source: [rag_architecture.drawio](images/rag_architecture.drawio)*
-
-<pre>
+﻿<pre>
 =====================================================================================================================================================================================
                                                                     RAG Architecture
 =====================================================================================================================================================================================
@@ -28,6 +24,32 @@
     - Context Engineering
     - RAG Engineering
 =====================================================================================================================================================================================
+</pre>
+
+<pre>
+<b>LLM Engineering</b>:
+
+    <b>NLP MODELS</b>
+        - ANN, RNN, LSTM, GRU
+        - Seq2Seq (Encoder-Decoder), Attention Mechanism
+
+    <b>TRANSFORMERS</b>
+        - BERT (Encoder-only)
+        - GPT (Decoder-only)
+        - T5 (Encoder-Decoder)
+        - MoE (Mixture of Experts)
+
+    <b>LLM DEVELOPMENT</b>                 : Pre-training → Post-training → Evaluation → Inference optimization
+
+        1. <b>Pre-training</b>             : Self-Supervised Learning, Foundation Model Training
+        2. <b>Post-training</b>:
+           - <b>Fine-Tuning</b>            : SFT / IFT, Full FT, PEFT (LoRA, QLoRA, Adapters, Prefix / Prompt Tuning)
+           - <b>Preference Alignment</b>   : RLHF (Reward Model + PPO), DPO
+           - <b>Knowledge Distillation</b> : Teacher → Student
+        3. <b>Model Evaluation</b>         : Accuracy, Reasoning, Benchmarking, Safety
+
+<b>LLM Inferencing</b>:
+    - Empty for now
 </pre>
 
 # RAG Top View
