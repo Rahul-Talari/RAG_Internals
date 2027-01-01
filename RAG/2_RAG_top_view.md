@@ -2,11 +2,10 @@
 =====================================================================================================================================================================================
                                                                     RAG Architecture
 =====================================================================================================================================================================================
-<b>Indexing (Offline)</b>: Document Ingestion → OCR / Parsing → Cleaning & Normalization → Metadata Extraction
-                    Chunking + Metadata Association → Embedding Generation → Knowledge Base Construction (Vector DB/Knowledge Graph)
+<b>Indexing (Offline)</b>: Document Ingestion → OCR / Parsing → Chunking + Metadata Association → Embedding Generation → Knowledge Base Construction (Vector DB/Knowledge Graph)
 
 <b>Session Management</b>  : Session Creation / Retrieval → Fetch Conversation History from DB
-<b>Retrieval (Online)</b>  : User Query → Query Processing → Query Embedding → Search (Semantic/Keyword/Hybrid) → Top-K Results → Reranking → Relevant Context Selection
+<b>Retrieval (Online)</b>  : User Query → Query Processing → Query Embedding → Search (Semantic/Keyword/Hybrid) → Top-K Results → Reranking(Relevant Context Selection)
 <b>Augmentation</b>        : System Prompt + Retrieved Context + Conversation Memory + User Question → Context-Aware Prompt Construction
 <b>Generation</b>          : Context-Aware Prompt → LLM → Optional Tool Calling (Tool Selection → Execution → Tool Result) → Guardrails & Output Validation → Final Answer + Citations
 <b>Session Persistance</b> : Save User Query + Assistant Response + Citations + Session Metadata → Update Conversation History in DB
@@ -20,9 +19,10 @@
 
 <b>Engineering</b>:
     - Prompt Engineering
+    - Context Engineering: Knowledge Base(vector DB, KG); Persistance memory(RDB) 
     - LLM Engineering, Inference Engineering
-    - Context Engineering
     - RAG Engineering
+    - Harness Engineering: Loop engineering + graph engineering
 =====================================================================================================================================================================================
 </pre>
 
@@ -47,6 +47,13 @@
            - <b>Preference Alignment</b>   : RLHF (Reward Model + PPO), DPO
            - <b>Knowledge Distillation</b> : Teacher → Student
         3. <b>Model Evaluation</b>         : Accuracy, Reasoning, Benchmarking, Safety
+
+    <b>LLM SELECTION</b>
+
+        1. <b>Weight Availability</b>         : Closed-Weight / Proprietary, Open-Weight, Open-Source
+        2. <b>Task Requirements</b>           : Reasoning (Effort), Coding, Multimodal, Audio, Agentic Tasks
+        3. <b>Context Window & Cost</b>       : Maximum Input Tokens, Maximum Output Tokens, Input / Output Pricing
+        4. <b>Model Quality & Performance</b> : Benchmark Scores, Accuracy, Reasoning, Reliability
 
 <b>LLM Inferencing</b>:
     - Empty for now

@@ -1,82 +1,56 @@
+<pre>
+=====================================================================================================================================================================
+                                                          <b>TEXT PROCESSING, LINGUISTIC ANALYSIS & EMBEDDINGS</b>
+=====================================================================================================================================================================
+<b>1. TEXT Processing & LINGUISTIC Analysis</b>
+
+    - <b>TEXT PREPROCESSING</b>  : Text Cleaning, Normalization, Tokenization, Stemming, Lemmatization, Stop Words
+    - <b>LINGUISTIC ANALYSIS</b> : POS Tagging, Named Entity Recognition (NER)
 
 
+<b>2. TEXT REPRESENTATION & EMBEDDINGS</b> : Converts text into numerical vectors that capture meaning; used for semantic search, similarity and clustering.
 
-
-
-
-1. TEXT Processing & LINGUISTIC Analysis
-   - TEXT PREPROCESSING  : Text Cleaning, Normalization, Tokenization, Stemming, Lemmatization, stop words
-   - LINGUISTIC ANALYSIS : POS Tagging, Named Entity Recognition (NER)
-
-
-
-
-
-
-2. TEXT REPRESENTATION & EMBEDDINGS : Converts text into numerical vectors that capture meaning; used for semantic search, similarity and clustering.
-
-
-    1. **FREQUENCY-BASED REPRESENTATIONS**        : Sparse vectors | Word / Document level | Frequency-based, limited semantic understanding
+    1. <b>FREQUENCY-BASED REPRESENTATIONS</b>         : Sparse vectors | Word / Document level | Frequency-based, limited semantic understanding
        - One-Hot Encoding (Word identity)
        - BoW (Word frequency)
        - TF-IDF (Word importance)
        - N-Grams (Local word order and phrases)
        - FastText
 
-
-    2. **ML-BASED STATIC WORD EMBEDDINGS**        : Dense vectors | Word level | Fixed representations learned from word relationships
+    2. <b>ML-BASED STATIC WORD EMBEDDINGS</b>         : Dense vectors | Word level | Fixed representations learned from word relationships
        - Word2Vec (CBOW, Skip-gram), GloVe
        - Average Word2Vec
 
-
-    3. **DL-BASED CONTEXTUAL EMBEDDINGS**         : Dense vectors | Token level | Representations vary with surrounding context
+    3. <b>DL-BASED CONTEXTUAL EMBEDDINGS</b>          : Dense vectors | Token level | Representations vary with surrounding context
        - ELMo (BiLSTM-based)
 
-
-    4. **TRANSFORMER-BASED CONTEXTUAL EMBEDDINGS**: Dense vectors | Token level | Contextual representations learned using self-attention
+    4. <b>TRANSFORMER-BASED CONTEXTUAL EMBEDDINGS</b> : Dense vectors | Token level | Contextual representations learned using self-attention
        - BERT, RoBERTa
 
-
-    5. **LLM-BASED SENTENCE/DOCUMENT EMBEDDINGS** : Dense vectors | Sentence / Document level | Captures overall semantic meaning
+    5. <b>LLM-BASED SENTENCE/DOCUMENT EMBEDDINGS</b>  : Dense vectors | Sentence / Document level | Captures overall semantic meaning
        - SBERT, Sentence Transformers
        - Modern LLM Embedding Models (E5, BGE, Nomic Embed)
 
-
-    6. **FINE-TUNING & EVALUATION**          : Adapting embedding models to specific tasks and measuring performance
-      - Fine-Tuning
-      - MTEB (Massive Text Embedding Benchmark)
-
-
-3. NLP Models - ANN, Transformers
-   - RNN, LSTM, GRU
-   - Seq2Seq (Encoder-Decoder), Attention Mechanism
-   - Transformers: BERT (Encoder-only), GPT (Decoder-only), T5 (Encoder-Decoder)
-   
-
-4. LLM Engineering
-   - Pre-training, Fine-tuning, Instruction Fine-Tuning (IFT)
-   - Parameter-Efficient Fine-Tuning (PEFT), LoRA, QLoRA
-   - RAG, Vector Databases, Reranking
-   - Prompt Engineering, Function Calling, Tool Calling
-   - LLM Evaluation, Agentic AI & Workflows
+    6. <b>FINE-TUNING & EVALUATION</b>                : Adapting embedding models to specific tasks and measuring performance
+       - Fine-Tuning
+       - MTEB (Massive Text Embedding Benchmark)
 
 
-**TEXT DATA HIERARCHY:**    Corpus (Collection of Documents) --> Document (Sequence of Words/Tokens) --> word/Token (Individual Text Unit) --> Vocabulary (Set of Unique Words/Tokens)
+<b>TEXT DATA HIERARCHY</b>
+
+    <b>Corpus</b> (Collection of Documents) → <b>Document</b> (Sequence of Words/Tokens) → <b>Word/Token</b> (Individual Text Unit) → <b>Vocabulary</b> (Set of Unique Words/Tokens)
 
 
-Tokenization       : Splitting text into smaller units (words, subwords or characters).
-Stemming           : Reducing words to root-like forms by removing prefixes or suffixes.
-Lemmatization      : Converting words into meaningful dictionary base forms (lemmas).
+<b>KEY TERMS</b>
 
-Stop Words         : Common words (e.g., is, the, a, an, of) often removed during text preprocessing due to low informational value.
-
-POS Tagging        : Assigning grammatical categories (Noun, Verb, Adjective, Adverb, etc.) to words based on their role in a sentence.
-
-NER                : Identifying and classifying entities in text, such as names of people, organizations, locations, dates, and money.
-
-
-
-
+    - <b>Tokenization</b>  : Splitting text into smaller units (words, subwords or characters).
+    - <b>Stemming</b>      : Reducing words to root-like forms by removing prefixes or suffixes.
+    - <b>Lemmatization</b> : Converting words into meaningful dictionary base forms (lemmas).
+    - <b>Stop Words</b>    : Common words (e.g., is, the, a, an, of) often removed during text preprocessing due to low informational value.
+    - <b>POS Tagging</b>   : Assigning grammatical categories (Noun, Verb, Adjective, Adverb, etc.) to words based on their role in a sentence.
+    - <b>NER</b>           : Identifying and classifying entities in text, such as names of people, organizations, locations, dates, and money.
+=====================================================================================================================================================================
+</pre>
 
 
 **ONE-HOT ENCODING:** It creates vectors for individual words, not directly for entire sentences. A sentence can be represented as a sequence or matrix of those word vectors.
