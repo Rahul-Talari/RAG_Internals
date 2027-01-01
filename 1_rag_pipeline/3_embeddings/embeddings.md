@@ -4,19 +4,36 @@
 
 **Used for:** semantic search · similarity · clustering · classification · retrieval
 
-**Contents:** [1. Embedding Types](#1-embedding-types) ([One-hot](#111-one-hot-encoding) · [BoW](#112-bag-of-words-bow) · [TF-IDF](#113-tf-idf-term-frequency-inverse-document-frequency) · [N-grams](#114-n-grams) · [Word2Vec](#121-word2vec)) · [2. Customization](#2-customization) · [3. Evaluation](#3-evaluation)
+## Index
+
+1. [Embedding Types](#1-embedding-types)
+   1. [Frequency-based representations](#11-frequency-based-representations)
+      1. [One-hot encoding](#111-one-hot-encoding)
+      2. [Bag of words (BoW)](#112-bag-of-words-bow)
+      3. [TF-IDF](#113-tf-idf-term-frequency-inverse-document-frequency)
+      4. [N-grams](#114-n-grams)
+   2. [Static word embeddings](#12-static-word-embeddings)
+      1. [Word2Vec](#121-word2vec)
+      2. [Other static embeddings](#122-other-static-embeddings)
+   3. [Contextual embeddings](#13-contextual-embeddings)
+   4. [Sentence and document embeddings](#14-sentence-and-document-embeddings)
+   5. [LLM-based embeddings](#15-llm-based-embeddings)
+2. [Customization](#2-customization)
+3. [Evaluation](#3-evaluation)
+
+---
+
+| Type                         | Vector        | Level                    | Characteristics                                                               |
+| ---------------------------- | ------------- | ------------------------ | ----------------------------------------------------------------------------- |
+| Frequency-based              | Sparse        | Word, sentence, document | Simple and interpretable; limited semantic understanding                      |
+| Static word (neural network) | Dense, static | Word                     | Fixed representations; learns semantic relationships from word statistics     |
+| Contextual                   | Dense         | Word or token            | Changes representation based on surrounding context                           |
+| Sentence/document            | Dense         | Sentence or document     | Captures overall meaning of larger text units for similarity and search       |
+| LLM-based                    | Dense         | Various                  | Strong semantic, contextual, and multilingual representations for RAG         |
 
 ---
 
 ## 1. Embedding Types
-
-| Type                          | Vector        | Level                    | Characteristics                                                                     |
-| ----------------------------- | ------------- | ------------------------ | ----------------------------------------------------------------------------------- |
-| Frequency-based               | Sparse        | Word, sentence, document | Simple and interpretable; uses word frequency; limited semantic understanding       |
-| Static word (neural network)  | Dense, static | Word                     | Fixed representations; learns semantic relationships from word statistics           |
-| Contextual                    | Dense         | Word or token            | Changes representation based on surrounding context                                 |
-| Sentence/document             | Dense         | Sentence or document     | Captures overall meaning of larger text units for similarity and search             |
-| LLM-based                     | Dense         | Various                  | Strong semantic, contextual, and multilingual representations for retrieval and RAG |
 
 ### 1.1 Frequency-based representations
 
@@ -138,7 +155,7 @@ CALCULATE TF-IDF FOR D1:
     loves  → 0/4 = 0
     coding → 0/4 = 0
 
-2. INVERSE DOCUMENT FREQUENCY (IDF):
+1. INVERSE DOCUMENT FREQUENCY (IDF):
     IDF = ln(N / DF)
 
     I      → ln(3/2) = 0.405
@@ -148,7 +165,7 @@ CALCULATE TF-IDF FOR D1:
     loves  → ln(3/1) = 1.099
     coding → ln(3/1) = 1.099
 
-3. TF-IDF CALCULATION:
+1. TF-IDF CALCULATION:
     TF-IDF = TF × IDF
 
     I      → 0.25 × 0.405 = 0.101
@@ -158,7 +175,7 @@ CALCULATE TF-IDF FOR D1:
     loves  → 0
     coding → 0
 
-4. FINAL TF-IDF VECTOR:
+1. FINAL TF-IDF VECTOR:
     D1 → [0.101, 0.101, 0.549, 0, 0, 0]
 ```
 
