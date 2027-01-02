@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 430" width="1600" height="513" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif"><defs><filter id="sh" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#1E1B4B" flood-opacity="0.25"/></filter><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5F7FF"/><stop offset="1" stop-color="#E4E9FF"/></linearGradient>
+<linearGradient id="g-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B76F0"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient><marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1D4ED8"/></marker>
+<linearGradient id="g-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#059669"/><stop offset="1" stop-color="#047857"/></linearGradient><marker id="m-green" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0 0L10 5L0 10z" fill="#047857"/></marker>
+<linearGradient id="g-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8305A"/><stop offset="1" stop-color="#BE123C"/></linearGradient><marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0 0L10 5L0 10z" fill="#BE123C"/></marker>
+<linearGradient id="g-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#6D28D9"/></linearGradient><marker id="m-purple" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6D28D9"/></marker>
+<linearGradient id="g-yellow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FCD34D"/><stop offset="1" stop-color="#F59E0B"/></linearGradient><marker id="m-yellow" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0 0L10 5L0 10z" fill="#F59E0B"/></marker>
+<linearGradient id="g-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F0640F"/><stop offset="1" stop-color="#C2410C"/></linearGradient><marker id="m-orange" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0 0L10 5L0 10z" fill="#C2410C"/></marker>
+<linearGradient id="g-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#64748B"/><stop offset="1" stop-color="#475569"/></linearGradient><marker id="m-slate" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker>
+</defs><rect width="1340" height="430" rx="16" fill="url(#bg)"/>
+<rect x="29.1304" y="60" width="626.304347826087" height="350" rx="16" fill="#fff" stroke="#A5B4FC" stroke-width="2" filter="url(#sh)"/>
+<rect x="684.565" y="60" width="626.304347826087" height="350" rx="16" fill="#fff" stroke="#A5B4FC" stroke-width="2" filter="url(#sh)"/>
+<path d="M342.283 190L342.283 154" fill="none" stroke="#047857" stroke-width="2" marker-end="url(#m-green)"/>
+<path d="M138.37 294L138.37 234" fill="none" stroke="#BE123C" stroke-width="3" marker-end="url(#m-red)"/>
+<path d="M342.283 294L342.283 234" fill="none" stroke="#6D28D9" stroke-width="3" marker-end="url(#m-purple)"/>
+<path d="M546.196 294L546.196 234" fill="none" stroke="#C2410C" stroke-width="3" marker-end="url(#m-orange)"/>
+<path d="M793.804 294L793.804 234" fill="none" stroke="#1D4ED8" stroke-width="3" marker-end="url(#m-blue)"/>
+<path d="M997.717 294L997.717 234" fill="none" stroke="#1D4ED8" stroke-width="3" marker-end="url(#m-blue)"/>
+<path d="M1201.63 294L1201.63 234" fill="none" stroke="#1D4ED8" stroke-width="3" marker-end="url(#m-blue)"/>
+<path d="M877.804 212L913.717 212" fill="none" stroke="#1D4ED8" stroke-width="3" marker-end="url(#m-blue)"/>
+<path d="M1081.72 212L1117.63 212" fill="none" stroke="#1D4ED8" stroke-width="3" marker-end="url(#m-blue)"/>
+<path d="M1201.63 190L1201.63 154" fill="none" stroke="#047857" stroke-width="2" marker-end="url(#m-green)"/>
+<text x="670" y="36.1" text-anchor="middle" font-size="26" fill="#1E293B" xml:space="preserve"><tspan font-size="26" font-weight="bold">ANN vs RNN: Slots and Weights</tspan></text>
+<text x="342.283" y="88.3" text-anchor="middle" font-size="18" fill="#BE123C" xml:space="preserve"><tspan font-size="18" font-weight="bold">ANN: every slot has its own weights</tspan></text>
+<text x="997.717" y="88.3" text-anchor="middle" font-size="18" fill="#1D4ED8" xml:space="preserve"><tspan font-size="18" font-weight="bold">RNN: one set of weights, used again</tspan></text>
+<rect x="258.283" y="110" width="168" height="44" rx="12" fill="url(#g-green)" filter="url(#sh)"/>
+<text x="342.283" y="137.6" text-anchor="middle" font-size="16" fill="#FFFFFF" xml:space="preserve"><tspan font-size="16" font-weight="bold">Output</tspan></text>
+<rect x="50.9783" y="190" width="582.6086956521739" height="44" rx="12" fill="url(#g-slate)" filter="url(#sh)"/>
+<text x="342.283" y="217.6" text-anchor="middle" font-size="16" fill="#FFFFFF" xml:space="preserve"><tspan font-size="16" font-weight="bold">Hidden layers (all words at once)</tspan></text>
+<rect x="1117.63" y="110" width="168" height="44" rx="12" fill="url(#g-green)" filter="url(#sh)"/>
+<text x="1201.63" y="137.6" text-anchor="middle" font-size="16" fill="#FFFFFF" xml:space="preserve"><tspan font-size="16" font-weight="bold">Output</tspan></text>
+<circle cx="138.3695652173913" cy="324" r="30" fill="url(#g-yellow)" filter="url(#sh)"/>
+<text x="138.37" y="330.65" text-anchor="middle" font-size="19" fill="#1E293B" xml:space="preserve"><tspan font-size="19" font-weight="bold">I</tspan></text>
+<circle cx="342.2826086956522" cy="324" r="30" fill="url(#g-yellow)" filter="url(#sh)"/>
+<text x="342.283" y="330.65" text-anchor="middle" font-size="19" fill="#1E293B" xml:space="preserve"><tspan font-size="19" font-weight="bold">love</tspan></text>
+<circle cx="546.195652173913" cy="324" r="30" fill="url(#g-yellow)" filter="url(#sh)"/>
+<text x="546.196" y="330.65" text-anchor="middle" font-size="19" fill="#1E293B" xml:space="preserve"><tspan font-size="19" font-weight="bold">AI</tspan></text>
+<circle cx="793.804347826087" cy="324" r="30" fill="url(#g-yellow)" filter="url(#sh)"/>
+<text x="793.804" y="330.65" text-anchor="middle" font-size="19" fill="#1E293B" xml:space="preserve"><tspan font-size="19" font-weight="bold">I</tspan></text>
+<rect x="709.804" y="190" width="168" height="44" rx="12" fill="url(#g-blue)" filter="url(#sh)"/>
+<text x="793.804" y="217.6" text-anchor="middle" font-size="16" fill="#FFFFFF" xml:space="preserve"><tspan font-size="16" font-weight="bold">Memory 1</tspan></text>
+<circle cx="997.7173913043479" cy="324" r="30" fill="url(#g-yellow)" filter="url(#sh)"/>
+<text x="997.717" y="330.65" text-anchor="middle" font-size="19" fill="#1E293B" xml:space="preserve"><tspan font-size="19" font-weight="bold">love</tspan></text>
+<rect x="913.717" y="190" width="168" height="44" rx="12" fill="url(#g-blue)" filter="url(#sh)"/>
+<text x="997.717" y="217.6" text-anchor="middle" font-size="16" fill="#FFFFFF" xml:space="preserve"><tspan font-size="16" font-weight="bold">Memory 2</tspan></text>
+<circle cx="1201.6304347826087" cy="324" r="30" fill="url(#g-yellow)" filter="url(#sh)"/>
+<text x="1201.63" y="330.65" text-anchor="middle" font-size="19" fill="#1E293B" xml:space="preserve"><tspan font-size="19" font-weight="bold">AI</tspan></text>
+<rect x="1117.63" y="190" width="168" height="44" rx="12" fill="url(#g-blue)" filter="url(#sh)"/>
+<text x="1201.63" y="217.6" text-anchor="middle" font-size="16" fill="#FFFFFF" xml:space="preserve"><tspan font-size="16" font-weight="bold">Memory 3</tspan></text>
+<text x="342.283" y="388.25" text-anchor="middle" font-size="15" fill="#BE123C" xml:space="preserve"><tspan font-size="15" font-weight="bold">A 4th word? No slot for it, so it is cut</tspan></text>
+<text x="997.717" y="388.25" text-anchor="middle" font-size="15" fill="#1D4ED8" xml:space="preserve"><tspan font-size="15" font-weight="bold">A 4th word? Just repeat the same step</tspan></text>
+<rect x="116.37" y="251" width="44" height="26" rx="13" fill="#fff" stroke="#BE123C"/><text x="138.37" y="268" text-anchor="middle" font-size="15" fill="#BE123C" xml:space="preserve"><tspan font-size="15" font-weight="bold">w</tspan><tspan dy="4" font-size="11.25" font-weight="bold">1</tspan></text>
+<rect x="320.283" y="251" width="44" height="26" rx="13" fill="#fff" stroke="#6D28D9"/><text x="342.283" y="268" text-anchor="middle" font-size="15" fill="#6D28D9" xml:space="preserve"><tspan font-size="15" font-weight="bold">w</tspan><tspan dy="4" font-size="11.25" font-weight="bold">2</tspan></text>
+<rect x="524.196" y="251" width="44" height="26" rx="13" fill="#fff" stroke="#C2410C"/><text x="546.196" y="268" text-anchor="middle" font-size="15" fill="#C2410C" xml:space="preserve"><tspan font-size="15" font-weight="bold">w</tspan><tspan dy="4" font-size="11.25" font-weight="bold">3</tspan></text>
+<rect x="771.804" y="251" width="44" height="26" rx="13" fill="#fff" stroke="#1D4ED8"/><text x="793.804" y="268" text-anchor="middle" font-size="15" fill="#1D4ED8" xml:space="preserve"><tspan font-size="15" font-weight="bold">W</tspan></text>
+<rect x="975.717" y="251" width="44" height="26" rx="13" fill="#fff" stroke="#1D4ED8"/><text x="997.717" y="268" text-anchor="middle" font-size="15" fill="#1D4ED8" xml:space="preserve"><tspan font-size="15" font-weight="bold">W</tspan></text>
+<rect x="1179.63" y="251" width="44" height="26" rx="13" fill="#fff" stroke="#1D4ED8"/><text x="1201.63" y="268" text-anchor="middle" font-size="15" fill="#1D4ED8" xml:space="preserve"><tspan font-size="15" font-weight="bold">W</tspan></text></svg>
